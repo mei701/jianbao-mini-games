@@ -14,14 +14,14 @@ match-3, sorting, decorating and gentle management sims. Easy to learn,
 
 | 游戏 Game | 玩法 How to play | 试玩 Play |
 |---|---|---|
-| 慢慢小屋 Slow Cottage | 亲手拖放家具，把小屋布置成喜欢的样子 / Drag & drop furniture to decorate your cottage | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/slow-cottage/) |
-| 花朵点点消 Flower Tap | 点一点，消一朵，一路花开 / Tap flowers to clear them and bloom your garden | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/flower-tap/) |
-| 点消大对决 Tap Duel: Deep Sea | 深海竞速点消，连锁得分 / Fast tap-matching under the sea | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/tap-duel-deep-sea/) |
-| 合合小汤圆 Tangyuan Merge | 掉落合成，越合越大 / Drop and merge tangyuan to grow them bigger | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/tangyuan-merge/) |
-| 弹弹棉花云 Bouncy Cotton Clouds | 弹弹云朵，收集星星 / Bounce on cotton clouds and collect stars | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/bouncy-cotton-clouds/) |
-| 泡泡纸狂欢 Bubble Wrap Party | 捏掉一点不开心 / Pop bubble wrap, pop the stress away | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/bubble-wrap-party/) |
-| 合成大果园 Orchard Merge | 合成水果，种出大果园 / Merge fruits to grow a big orchard | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/orchard-merge/) |
-| 气球砰砰铺 Balloon Pop Shop | 飞镖扎气球，今晚来点好彩头 / Throw darts, pop balloons, win prizes | [▶ 试玩 Play](https://mei701m-arch.github.io/jianbao-mini-games/games/balloon-pop-shop/) |
+| 慢慢小屋 Slow Cottage | 亲手拖放家具，把小屋布置成喜欢的样子 / Drag & drop furniture to decorate your cottage | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/slow-cottage/) |
+| 花朵点点消 Flower Tap | 点一点，消一朵，一路花开 / Tap flowers to clear them and bloom your garden | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/flower-tap/) |
+| 点消大对决 Tap Duel: Deep Sea | 深海竞速点消，连锁得分 / Fast tap-matching under the sea | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/tap-duel-deep-sea/) |
+| 合合小汤圆 Tangyuan Merge | 掉落合成，越合越大 / Drop and merge tangyuan to grow them bigger | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/tangyuan-merge/) |
+| 弹弹棉花云 Bouncy Cotton Clouds | 弹弹云朵，收集星星 / Bounce on cotton clouds and collect stars | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/bouncy-cotton-clouds/) |
+| 泡泡纸狂欢 Bubble Wrap Party | 捏掉一点不开心 / Pop bubble wrap, pop the stress away | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/bubble-wrap-party/) |
+| 合成大果园 Orchard Merge | 合成水果，种出大果园 / Merge fruits to grow a big orchard | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/orchard-merge/) |
+| 气球砰砰铺 Balloon Pop Shop | 飞镖扎气球，今晚来点好彩头 / Throw darts, pop balloons, win prizes | [▶ 试玩 Play](https://mei701.github.io/jianbao-mini-games/games/balloon-pop-shop/) |
 
 > ⚠️ 注意：合合小汤圆、弹弹棉花云、泡泡纸狂欢、气球砰砰铺这 4 款刷新页面后进度会重置。
 > Note: Tangyuan Merge, Bouncy Cotton Clouds, Bubble Wrap Party and Balloon Pop Shop reset progress when the page is refreshed.
